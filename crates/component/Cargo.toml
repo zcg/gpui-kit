@@ -16,6 +16,7 @@ doctest = false
 
 [features]
 gpui-fast = ["dep:gpui-fast", "gpui-base/gpui-fast", "gpui-kit-assets/gpui-fast"]
+gpui-pre = ["dep:gpui", "gpui-base/gpui-pre", "gpui-kit-assets/gpui-pre"]
 test-support = ["gpui/test-support", "gpui-base/test-support", "gpui-fast?/test-support"]
 decimal = ["gpui-base/decimal"]
 inspector = ["gpui_macros/inspector", "gpui/inspector", "gpui-base/inspector", "gpui-fast?/inspector"]
@@ -123,7 +124,7 @@ unicode-segmentation = "1"
 similar = { version = "2.7", features = ["unicode"] }
 regex = "1"
 anyhow.workspace = true
-gpui = { workspace = true }
+gpui = { workspace = true, optional = true }
 gpui-fast = { workspace = true, optional = true }
 gpui_macros.workspace = true
 gpui-base.workspace = true
